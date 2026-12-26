@@ -1,0 +1,24 @@
+{
+  "name": "remotion-space-opera",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts --port 3000",
+    "tts": "node generate-audio.mjs",
+    "render": "npx remotion render src/index.ts SpaceOpera out/space-opera.mp4 --gl=swangle --concurrency=2 --crf=20 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/three": "^4.0.0",
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.169.0",
+    "kokoro-js": "^1.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.169.0",
+    "typescript": "^5.6.3"
+  }
+}

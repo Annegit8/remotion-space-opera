@@ -1,0 +1,20 @@
+{
+  "durationSec": 18,
+  "captions": [
+    {
+      "text": "Episode Four. A new deterministic pipeline.",
+      "startSec": 0.3,
+      "endSec": 3.59
+    },
+    {
+      "text": "Powered by code instead of random pixels, automated engines achieve frame-accurate consistency across the galaxy.",
+      "startSec": 3.59,
+      "endSec": 12.23
+    },
+    {
+      "text": "Engaging hyperspace jump. Starfighter squadron entering sector seven.",
+      "startSec": 12.23,
+      "endSec": 17.5
+    }
+  ]
+}
