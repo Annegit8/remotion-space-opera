@@ -1,0 +1,43 @@
+{
+  "toolName": "FlowForge AI Studio",
+  "accentColor": "#38bdf8",
+  "imageFile": "hero.svg",
+  "durationSec": 26,
+  "segments": [
+    {
+      "key": "hook",
+      "badge": "FlowForge AI Studio",
+      "text": "Stop wasting hours editing videos manually when code can automate your entire workflow.",
+      "startSec": 0.3,
+      "endSec": 6.19
+    },
+    {
+      "key": "feat_0",
+      "badge": "Instant Script Sync",
+      "text": "Turn any sales page or outline into timed voiceovers and captions automatically.",
+      "startSec": 6.19,
+      "endSec": 11.61
+    },
+    {
+      "key": "feat_1",
+      "badge": "3D Studio Visuals",
+      "text": "Showcase your product on floating three-D screens with smooth camera sweeps.",
+      "startSec": 11.61,
+      "endSec": 16.76
+    },
+    {
+      "key": "feat_2",
+      "badge": "Zero GPU Needed",
+      "text": "Render crisp vertical videos straight from your browser or cloud workspace.",
+      "startSec": 16.76,
+      "endSec": 21.84
+    },
+    {
+      "key": "cta",
+      "badge": "GET STARTED",
+      "text": "Check the link below to try FlowForge AI Studio today!",
+      "startSec": 21.84,
+      "endSec": 25.5
+    }
+  ]
+}

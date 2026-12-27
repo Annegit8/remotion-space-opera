@@ -1,0 +1,22 @@
+{
+  "salesPageUrl": "",
+  "voice": "af_bella",
+  "accentColor": "#38bdf8",
+  "toolName": "FlowForge AI Studio",
+  "hook": "Stop wasting hours editing videos manually when code can automate your entire workflow.",
+  "features": [
+    {
+      "badge": "Instant Script Sync",
+      "narration": "Turn any sales page or outline into timed voiceovers and captions automatically."
+    },
+    {
+      "badge": "3D Studio Visuals",
+      "narration": "Showcase your product on floating three-D screens with smooth camera sweeps."
+    },
+    {
+      "badge": "Zero GPU Needed",
+      "narration": "Render crisp vertical videos straight from your browser or cloud workspace."
+    }
+  ],
+  "cta": "Check the link below to try FlowForge AI Studio today!"
+}
