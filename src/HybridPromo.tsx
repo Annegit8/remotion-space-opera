@@ -6,8 +6,8 @@ import promo from './promo-timeline.json';
 const h = React.createElement;
 
 export const HybridPromo: React.FC<{ bgType?: 'none' | 'video' | 'image'; bgFile?: string }> = ({
-  bgType = 'none',
-  bgFile = 'bg.mp4',
+  bgType = 'image',
+  bgFile = 'now-it-sells.png',
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();

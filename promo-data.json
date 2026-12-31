@@ -1,22 +1,22 @@
 {
   "salesPageUrl": "",
-  "voice": "af_bella",
-  "accentColor": "#38bdf8",
-  "toolName": "FlowForge AI Studio",
-  "hook": "Stop wasting hours editing videos manually when code can automate your entire workflow.",
+  "voice": "bm_george",
+  "accentColor": "#10b981",
+  "toolName": "Now It Sells",
+  "hook": "Your product is finally done, yet your sales page is still just a messy pile of notes.",
   "features": [
     {
-      "badge": "Instant Script Sync",
-      "narration": "Turn any sales page or outline into timed voiceovers and captions automatically."
+      "badge": "The Pain Point",
+      "narration": "Generic AI drafts sound fine on the surface, but they invent fake proof and miss the real buyer objection."
     },
     {
-      "badge": "3D Studio Visuals",
-      "narration": "Showcase your product on floating three-D screens with smooth camera sweeps."
+      "badge": "The 16-Step Solution",
+      "narration": "Now It Sells turns Claude or ChatGPT into a structured copywriter using the proven sixteen-step Switch Sequence Formula."
     },
     {
-      "badge": "Zero GPU Needed",
-      "narration": "Render crisp vertical videos straight from your browser or cloud workspace."
+      "badge": "One Brief, Full Campaign",
+      "narration": "It writes your sales page, launch emails, video scripts, and ads using your real facts with zero made-up claims."
     }
   ],
-  "cta": "Check the link below to try FlowForge AI Studio today!"
+  "cta": "Grab Now It Sells for seventeen dollars with coupon SELLVIP while launch pricing is live!"
 }

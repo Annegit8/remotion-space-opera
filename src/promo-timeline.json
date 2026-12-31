@@ -1,42 +1,42 @@
 {
-  "toolName": "FlowForge AI Studio",
-  "accentColor": "#38bdf8",
+  "toolName": "Now It Sells",
+  "accentColor": "#10b981",
   "imageFile": "hero.svg",
   "durationSec": 26,
   "segments": [
     {
       "key": "hook",
-      "badge": "FlowForge AI Studio",
-      "text": "Stop wasting hours editing videos manually when code can automate your entire workflow.",
+      "badge": "Now It Sells",
+      "text": "Your product is finally done, yet your sales page is still just a messy pile of notes.",
       "startSec": 0.3,
-      "endSec": 6.19
+      "endSec": 4.52
     },
     {
       "key": "feat_0",
-      "badge": "Instant Script Sync",
-      "text": "Turn any sales page or outline into timed voiceovers and captions automatically.",
-      "startSec": 6.19,
-      "endSec": 11.61
+      "badge": "The Pain Point",
+      "text": "Generic AI drafts sound fine on the surface, but they invent fake proof and miss the real buyer objection.",
+      "startSec": 4.52,
+      "endSec": 9.73
     },
     {
       "key": "feat_1",
-      "badge": "3D Studio Visuals",
-      "text": "Showcase your product on floating three-D screens with smooth camera sweeps.",
-      "startSec": 11.61,
-      "endSec": 16.76
+      "badge": "The 16-Step Solution",
+      "text": "Now It Sells turns Claude or ChatGPT into a structured copywriter using the proven sixteen-step Switch Sequence Formula.",
+      "startSec": 9.73,
+      "endSec": 15.63
     },
     {
       "key": "feat_2",
-      "badge": "Zero GPU Needed",
-      "text": "Render crisp vertical videos straight from your browser or cloud workspace.",
-      "startSec": 16.76,
-      "endSec": 21.84
+      "badge": "One Brief, Full Campaign",
+      "text": "It writes your sales page, launch emails, video scripts, and ads using your real facts with zero made-up claims.",
+      "startSec": 15.63,
+      "endSec": 21.13
     },
     {
       "key": "cta",
       "badge": "GET STARTED",
-      "text": "Check the link below to try FlowForge AI Studio today!",
-      "startSec": 21.84,
+      "text": "Grab Now It Sells for seventeen dollars with coupon SELLVIP while launch pricing is live!",
+      "startSec": 21.13,
       "endSec": 25.5
     }
   ]
