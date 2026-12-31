@@ -1,13 +1,13 @@
 {
   "toolName": "Treads ChaChing",
   "accentColor": "#f97316",
-  "durationSec": 75,
+  "durationSec": 76,
   "segments": [
     {
       "key": "hook",
       "badge": "STOP MAKING VIDEOS",
       "text": "A sixty-three-year-old struggling marketer went from spending hours creating videos to generating over three point two K using simple AI-powered Threads posts.",
-      "imageFile": "treads_bg_0.jpg",
+      "imageFile": "",
       "audioFile": "treads_seg_0.wav",
       "startSec": 0.25,
       "endSec": 11.875
@@ -16,7 +16,7 @@
       "key": "pain",
       "badge": "THE OLD STRUGGLE",
       "text": "If you are tired of recording videos, complicated editing, and burning money on paid ads without earning commissions, there is a much simpler way.",
-      "imageFile": "treads_bg_1.jpg",
+      "imageFile": "",
       "audioFile": "treads_seg_1.wav",
       "startSec": 11.875,
       "endSec": 21.75
@@ -25,7 +25,7 @@
       "key": "solution",
       "badge": "TREADS CHACHING",
       "text": "Introducing Treads ChaChing, the beginner-friendly A-to-Z blueprint by Jenelle and Ivana that turns short text posts into daily traffic and leads.",
-      "imageFile": "treads_bg_2.jpg",
+      "imageFile": "",
       "audioFile": "treads_seg_2.wav",
       "startSec": 21.75,
       "endSec": 32.375
@@ -34,7 +34,7 @@
       "key": "steps",
       "badge": "AS SIMPLE AS 1-2-3",
       "text": "Follow a simple twenty-minute daily routine: create engaging posts with AI, attract targeted followers, and monetize your attention without showing your face.",
-      "imageFile": "treads_bg_3.jpg",
+      "imageFile": "",
       "audioFile": "treads_seg_3.wav",
       "startSec": 32.375,
       "endSec": 43.675
@@ -60,11 +60,11 @@
     {
       "key": "cta",
       "badge": "ONLY $22 TODAY",
-      "text": "Get five dollars off instantly at checkout and grab everything for just twenty-two dollars with a fourteen-day money-back guarantee. Tap the link now!",
+      "text": "Get five dollars off instantly at checkout and grab everything for just twenty-two dollars with a fourteen-day money-back guarantee. Tap the bio link now.",
       "imageFile": "",
       "audioFile": "treads_seg_6.wav",
       "startSec": 63.95,
-      "endSec": 74.05
+      "endSec": 74.65
     }
   ]
 }
